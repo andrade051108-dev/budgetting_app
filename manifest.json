@@ -1,0 +1,16 @@
+{
+  "name": "Randy's Budget Tracker",
+  "short_name": "Budget",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c3e50",
+  "description": "A simple offline budget tracker for personal use.",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
